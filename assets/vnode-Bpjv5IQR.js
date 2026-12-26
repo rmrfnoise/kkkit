@@ -1,0 +1,1 @@
+import{I as o,z as a,al as u,am as f,an as m,F as i}from"./index-B1eWhs8_.js";import{l as b}from"./index-Um4-lfxK.js";const t=r=>{const n=o(r)?r:[r],s=[];return n.forEach(e=>{o(e)?s.push(...t(e)):a(e)&&e.component?.subTree?s.push(e,...t(e.component.subTree)):a(e)&&o(e.children)?s.push(...t(e.children)):a(e)&&e.shapeFlag===2?s.push(...t(e.type())):s.push(e)}),s};export{t as f};
